@@ -9,7 +9,7 @@
 Debemos crear la documentación para la primera entrega.
 > * La introducción la realizará Iker Jiménez Herrero (UO276417)
 > * Las restricciones las documentará Sergio Murillo Álvarez (UO277178)
-> * El contexto y objetivo lo realizarán Pablo Alonso Alonso (UO277931) y Pablo Fernández Díaz (UO270157)
+> * El contexto y objetivo los documentarán Pablo Alonso Alonso (UO277931) y Pablo Fernández Díaz (UO270157)
 ## Revisión de trabajos anteriores
 Hemos visto el vídeo con pautas para la creación de diagramas y leído el artículo sobre SOLID.
 ## Decisiones tomadas
