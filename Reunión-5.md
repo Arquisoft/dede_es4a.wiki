@@ -6,7 +6,7 @@
 * Pablo Fernández Díaz (UO270157)
 * Sergio Murillo Álvarez (UO277178)
 ## Reparto de trabajos (issues)
-* Corregir cada uno las partes de la documentación con errores o mejoras. Issues: [Apartado 2](https://github.com/Arquisoft/dede_es4a/issues/37) - [Apartado 9](https://github.com/Arquisoft/dede_es4a/issues/44) - [Apartado 10](https://github.com/Arquisoft/dede_es4a/issues/45)
+* Corregir cada uno las partes de la documentación con errores o mejoras. Issues: [Apartado 1](https://github.com/Arquisoft/dede_es4a/issues/35) - [Apartado 2](https://github.com/Arquisoft/dede_es4a/issues/37) - [Apartado 3](https://github.com/Arquisoft/dede_es4a/issues/38) - [Apartado 4](https://github.com/Arquisoft/dede_es4a/issues/39) - [Apartado 5](https://github.com/Arquisoft/dede_es4a/issues/40) - [Apartado 6](https://github.com/Arquisoft/dede_es4a/issues/41) - [Apartado 7](https://github.com/Arquisoft/dede_es4a/issues/42) - [Apartado 8](https://github.com/Arquisoft/dede_es4a/issues/43) - [Apartado 9](https://github.com/Arquisoft/dede_es4a/issues/44) - [Apartado 10](https://github.com/Arquisoft/dede_es4a/issues/45) - [Apartado 10](https://github.com/Arquisoft/dede_es4a/issues/46)
 * Iker Jiménez y Pablo Fernández deben aprender [React](https://github.com/Arquisoft/dede_es4a/issues/52).
 * Sergio Murillo y Pablo Alonso deben aprender [MongoDB y Express](https://github.com/Arquisoft/dede_es4a/issues/47)
 ## Revisión de trabajos anteriores
