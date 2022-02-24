@@ -6,8 +6,8 @@
 * Pablo Fernández Díaz (UO270157)
 * Sergio Murillo Álvarez (UO277178)
 ## Reparto de trabajos (issues)
-* Todos debemos buscar información y aprender TypeScript, SOLID y React. 
-* Informarnos acerca de los diferentes tipos de Base de Datos para finalmente escoger una e implementarla en nuestra aplicación.
+* Todos debemos buscar información y aprender [TypeScript, SOLID y React](https://github.com/Arquisoft/dede_es4a/issues/5).
+* Informarnos acerca de los diferentes tipos de [Base de Datos](https://github.com/Arquisoft/dede_es4a/issues/3) para finalmente escoger una e implementarla en nuestra aplicación.
 ## Revisión de trabajos anteriores
 ------
 ## Decisiones tomadas
