@@ -6,9 +6,9 @@
 * Pablo Fernández Díaz (UO270157)
 * Sergio Murillo Álvarez (UO277178)
 ## Reparto de trabajos (issues)
-* Corregir cada uno las partes de la documentación con errores o mejoras.
-* Iker Jiménez y Pablo Fernández deben aprender React.
-* Sergio Murillo y Pablo Alonso deben aprender MongoDB y Express.
+* Corregir cada uno las partes de la documentación con errores o mejoras. Issues: https://github.com/Arquisoft/dede_es4a/issues/37 - https://github.com/Arquisoft/dede_es4a/issues/44 - https://github.com/Arquisoft/dede_es4a/issues/45
+* Iker Jiménez y Pablo Fernández deben aprender React. Issue: https://github.com/Arquisoft/dede_es4a/issues/52 
+* Sergio Murillo y Pablo Alonso deben aprender MongoDB y Express. Issue: https://github.com/Arquisoft/dede_es4a/issues/47
 ## Revisión de trabajos anteriores
 Ya hemos buscado información sobre [TypeScript](https://github.com/Arquisoft/dede_es4a/issues/5) y [Pods de SOLID](https://github.com/Arquisoft/dede_es4a/issues/4).
 ## Decisiones tomadas
