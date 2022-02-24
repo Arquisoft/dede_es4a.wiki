@@ -6,8 +6,8 @@
 * Pablo Fernández Díaz (UO270157)
 * Sergio Murillo Álvarez (UO277178)
 ## Reparto de trabajos (issues)
-* Ver video diagramas UML
-* Leer artículo sobre SOLID
+* Ver [video diagramas UML](https://github.com/Arquisoft/dede_es4a/issues/6).
+* Leer artículo sobre [SOLID](https://github.com/Arquisoft/dede_es4a/issues/7).
 ## Revisión de trabajos anteriores
 Ya hemos empezado a investigar y aprender TypeScript.
 También hemos buscado información sobre los distintos modelos de Bases de Datos.
