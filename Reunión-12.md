@@ -11,6 +11,7 @@
 * [Arreglar los problemas para añadir productos](https://github.com/Arquisoft/dede_es4a/issues/153).
 * Añadir [vista para dirección de reparto](https://github.com/Arquisoft/dede_es4a/issues/172).
 * [Cambios Front-end](https://github.com/Arquisoft/dede_es4a/issues/170).
+* [Modificar estado de pedidos](https://github.com/Arquisoft/dede_es4a/issues/171).
 ## Revisión de trabajos anteriores
 * Hemos añadido los [pedidos](https://github.com/Arquisoft/dede_es4a/issues/159).
 * Hemos añadido el [método de pago](https://github.com/Arquisoft/dede_es4a/issues/160).
