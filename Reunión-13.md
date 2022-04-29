@@ -18,4 +18,4 @@
 * [Cambios Front-end](https://github.com/Arquisoft/dede_es4a/issues/170).
 * [Modificar estado de pedidos](https://github.com/Arquisoft/dede_es4a/issues/171).
 ## Decisiones tomadas
-Hemos decidido que el carrito de cada usuario se guardará en sesión.
+Hemos decidido que el carrito de cada usuario se guardará en sesión. Cuando se haga un pedido, el usuario recibirá un correo con los detalles.
