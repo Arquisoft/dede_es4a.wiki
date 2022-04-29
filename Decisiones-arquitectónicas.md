@@ -54,3 +54,10 @@
 - **Contexto**: Se necesita una base de datos en la que poder ejecutar pruebas sin que afecten al proyecto.
 - **Decisión**: Se ha creado otro clúster de MongoDB.
 - **Consecuencias**: Crear una nueva conexión para la ejecución de tests.
+
+## Decisión arquitectónica 9
+- **Título**: Envío de correos electrónicos
+- **Estado**: Aceptada
+- **Contexto**: Se necesita una API que nos permita enviar un resumen de un pedido al cliente.
+- **Decisión**: Se ha acordado utilizado 'nodemailer', dado que permite el envío de correos electrónicos desde distintos hosts (en nuestro caso Gmail).
+- **Consecuencias**: Aprender a utilizar la API y configurarla para poder enviar correos con nuestra cuenta de Gmail.
