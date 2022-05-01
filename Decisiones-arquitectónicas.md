@@ -61,3 +61,24 @@
 - **Contexto**: Se necesita una API que nos permita enviar un resumen de un pedido al cliente.
 - **Decisión**: Se ha acordado utilizado 'nodemailer', dado que permite el envío de correos electrónicos desde distintos hosts (en nuestro caso Gmail).
 - **Consecuencias**: Aprender a utilizar la API y configurarla para poder enviar correos con nuestra cuenta de Gmail.
+
+## Decisión arquitectónica 10
+- **Título**: Notificaciones al usuario
+- **Estado**: Aceptada
+- **Contexto**: Se necesitan notificaciones emergentes para informar a los usuarios.
+- **Decisión**: Se ha acordado utilizar la librería 'react-toastify'.
+- **Consecuencias**: Aprender a utilizar esta librería y la variedad de notificaciones existentes.
+
+## Decisión arquitectónica 11
+- **Título**: Almacenamiento en sesión de objetos
+- **Estado**: Aceptada
+- **Contexto**: Se necesita guardar en sesión objetos.
+- **Decisión**: Se ha acordado utilizar la librería 'react-client-session'.
+- **Consecuencias**: Aprender a utilizar esta librería.
+
+## Decisión arquitectónica 12
+- **Título**: Rutas URL
+- **Estado**: Aceptada
+- **Contexto**: Se necesita crear las rutas de la aplicación y acceder a rutas concretas.
+- **Decisión**: Se ha acordado utilizar la librería 'react-router-dom'.
+- **Consecuencias**: Aprender a utilizar esta librería para poder crear las rutas de la aplicación y enlaces a las rutas.
