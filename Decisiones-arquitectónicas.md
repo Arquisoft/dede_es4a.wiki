@@ -82,3 +82,10 @@
 - **Contexto**: Se necesita crear las rutas de la aplicación y acceder a rutas concretas.
 - **Decisión**: Se ha acordado utilizar la librería 'react-router-dom'.
 - **Consecuencias**: Aprender a utilizar esta librería para poder crear las rutas de la aplicación y enlaces a las rutas.
+
+## Decisión arquitectónica 13
+- **Título**: Cálculo de costes de envío
+- **Estado**: Aceptada
+- **Contexto**: Se necesita una API que nos permita calcular los costes de envío en función de la ubicación del cliente.
+- **Decisión**: Se ha acordado utilizar la API de shippo
+- **Consecuencias**: Aprender a utilizar esta API y cómo podemos pasarle la dirección de un POD.
